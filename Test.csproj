@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <PackageReference Include="tipe.console.flags" Version="1.1.1" />
+    <PackageReference Include="tipe.console.utils" Version="1.0.0" />
+    <PackageReference Include="tipe.generic.tui" Version="1.0.1" />
+  </ItemGroup>
+
+</Project>
